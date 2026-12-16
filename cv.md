@@ -132,6 +132,9 @@ Saratov State Technical University — Engineer’s degree
 Claude Certified Architect – Foundations — Anthropic  
 *Issued 22 Sep 2026*
 
+OpenAI Cyber Deployment Practitioner - OpenAI  
+*Issued 16 Dec 2026*
+
 ## Skills
 
 | Area | Skills |
